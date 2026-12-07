@@ -1,0 +1,20 @@
+# Python虚拟环境
+.venv/
+
+# Python缓存
+__pycache__/
+*.pyc
+
+# 环境变量和敏感配置
+.env
+.env.*
+
+# 测试缓存
+.pytest_cache/
+
+# IDE配置
+.idea/
+.vscode/
+
+# 操作系统文件
+.DS_Store
