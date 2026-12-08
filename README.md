@@ -38,3 +38,6 @@ Git 版本管理和后端 API 开发。
 - SQLAlchemy ORM
 - 文档上传与管理
 - RAG 知识库功能
+## Developer
+
+Personal AI Engineering Learning Project.
