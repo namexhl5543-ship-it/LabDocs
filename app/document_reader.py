@@ -3,7 +3,8 @@ from typing import Iterator
 
 
 def read_documents(
-    file_path: Path
+    file_path: Path,
+    keyword: str=""
 ) -> Iterator[str]:
 
     with file_path.open(
@@ -14,6 +15,5 @@ def read_documents(
         for line in file:
 
             document = line.strip()
-
-            if document:
-                yield document
+            if document and keyword in document:
+            	yield document
