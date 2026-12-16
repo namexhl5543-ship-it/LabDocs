@@ -6,6 +6,7 @@ def read_documents(
     file_path: Path,
     keyword: str=""
 ) -> Iterator[str]:
+    keyword=keyword.strip()
 
     with file_path.open(
         mode="r",
